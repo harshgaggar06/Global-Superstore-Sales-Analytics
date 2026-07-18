@@ -1,4 +1,5 @@
 # 📊 Global Superstore Sales Analytics
+![Dashboard](dashboard.jpeg)
 
 An end-to-end retail sales analytics project built using Excel, PostgreSQL, Alteryx, and Power BI.
 
